@@ -1,4 +1,4 @@
-"""Generates matrix.svg: Matrix-style digital rain that decodes into the name."""
+"""Generates kapelew.svg: Matrix-style digital rain that decodes into the name."""
 import random
 
 random.seed(11)
@@ -13,10 +13,16 @@ FONT = {
 GLYPHS = "ｱｲｳｴｵｶｷｸｹｺｻｼｽｾｿﾀﾁﾂﾃﾄﾅﾆﾇﾈﾊﾋﾌﾍﾎﾏﾐﾑﾒﾓﾔﾕﾖﾗﾘﾙﾚﾛﾜ0123456789"
 W, H, WORD, LOOP = 1000, 300, "KAPELEW", 16
 CW, CH = 10.4, 13
+# Okno jak w terminal.svg, który ma szerokość 800, stąd skala 1.25.
+S = W / 800
+BAR, RAIN_Y = 42 * S, 118
+FULL = RAIN_Y + H
+PROMPT, COMMAND, CHAR = "kapelew@github:~$", "cmatrix", 13.2 * S
 
-out = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" role="img" aria-label="kapelew">
+out = [f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {FULL}" role="img" aria-label="kapelew">
 <style>
 text{{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",ui-monospace,monospace;text-anchor:middle}}
+.t{{font:27.5px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;text-anchor:start}}
 .r{{font-size:14px;fill:#12805a;animation:f var(--s) linear var(--t) infinite both}}
 .h{{fill:#c9f7e2}}
 .n{{font-size:12.5px;font-weight:700;fill:#35c28d;animation:d {LOOP}s linear var(--t) infinite both}}
@@ -24,8 +30,15 @@ text{{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",ui-
 @keyframes d{{0%{{opacity:0}}1%{{opacity:1;fill:#f0fff8}}6%,80%{{opacity:1;fill:#35c28d}}88%,100%{{opacity:0}}}}
 @media (prefers-reduced-motion:reduce){{.r,.n{{animation:none}}}}
 </style>
-<clipPath id="c"><rect width="{W}" height="{H}" rx="14"/></clipPath>
-<g clip-path="url(#c)"><rect width="{W}" height="{H}" fill="#050b09"/>''']
+<clipPath id="c"><rect width="{W}" height="{FULL}" rx="{14 * S}"/></clipPath>
+<g clip-path="url(#c)"><rect width="{W}" height="{FULL}" fill="#050b09"/>
+<rect width="{W}" height="{BAR}" fill="#0b1a15"/>
+<text class="t" x="{30 * S}" y="105" fill="#1c8a63" textLength="{len(PROMPT) * CHAR:.1f}">{PROMPT}</text>
+<text class="t" x="{30 * S + (len(PROMPT) + 1) * CHAR:.1f}" y="105" fill="#c9f7e2" textLength="{len(COMMAND) * CHAR:.1f}">{COMMAND}</text>''']
+for i, color in enumerate(("#1c8a63", "#14624a", "#0e4534")):
+    out.append(f'<circle cx="{(26 + i * 22) * S}" cy="{BAR / 2}" r="{6.5 * S}" fill="{color}"/>')
+# zagnieżdżone svg przycina deszcz do obszaru pod komendą
+out.append(f'<svg y="{RAIN_Y}" width="{W}" height="{H}">')
 
 for col in range(62):
     x = 8 + col * 16
@@ -50,5 +63,6 @@ for n, letter in enumerate(WORD):
                     gx, gy = (n * 6 + c) * 2 + i, r * 2 + j
                     start = random.Random(gx).uniform(0, 1.6) + gy * .07 - .9
                     out.append(f'<text class="n" x="{x0 + gx * CW:.1f}" y="{y0 + gy * CH:.0f}" style="--t:{start:.2f}s">{random.choice(GLYPHS)}</text>')
-out.append("</g></svg>")
-open("matrix.svg", "w", encoding="utf-8").write("\n".join(out))
+out.append(f'</svg></g><rect x="{S}" y="{S}" width="{W - 2 * S}" height="{FULL - 2 * S}" rx="{13 * S}" '
+           f'fill="none" stroke="#14402f" stroke-width="{2 * S}"/></svg>')
+open("kapelew.svg", "w", encoding="utf-8").write("\n".join(out))

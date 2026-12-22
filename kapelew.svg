@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-label="kapelew">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 418" role="img" aria-label="kapelew">
 <style>
 text{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",ui-monospace,monospace;text-anchor:middle}
+.t{font:27.5px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;text-anchor:start}
 .r{font-size:14px;fill:#12805a;animation:f var(--s) linear var(--t) infinite both}
 .h{fill:#c9f7e2}
 .n{font-size:12.5px;font-weight:700;fill:#35c28d;animation:d 16s linear var(--t) infinite both}
@@ -8,8 +9,15 @@ text{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",ui-m
 @keyframes d{0%{opacity:0}1%{opacity:1;fill:#f0fff8}6%,80%{opacity:1;fill:#35c28d}88%,100%{opacity:0}}
 @media (prefers-reduced-motion:reduce){.r,.n{animation:none}}
 </style>
-<clipPath id="c"><rect width="1000" height="300" rx="14"/></clipPath>
-<g clip-path="url(#c)"><rect width="1000" height="300" fill="#050b09"/>
+<clipPath id="c"><rect width="1000" height="418" rx="17.5"/></clipPath>
+<g clip-path="url(#c)"><rect width="1000" height="418" fill="#050b09"/>
+<rect width="1000" height="52.5" fill="#0b1a15"/>
+<text class="t" x="37.5" y="105" fill="#1c8a63" textLength="280.5">kapelew@github:~$</text>
+<text class="t" x="334.5" y="105" fill="#c9f7e2" textLength="115.5">cmatrix</text>
+<circle cx="32.5" cy="26.25" r="8.125" fill="#1c8a63"/>
+<circle cx="60.0" cy="26.25" r="8.125" fill="#14624a"/>
+<circle cx="87.5" cy="26.25" r="8.125" fill="#0e4534"/>
+<svg y="118" width="1000" height="300">
 <text class="r" y="15" style="--a:-249px;--b:295px;--s:9.2s;--t:-0.9s"><tspan x="8" dy="16" opacity="0.08">6</tspan><tspan x="8" dy="16" opacity="0.12">ﾏ</tspan><tspan x="8" dy="16" opacity="0.15">ﾎ</tspan><tspan x="8" dy="16" opacity="0.19">ﾒ</tspan><tspan x="8" dy="16" opacity="0.22">ﾗ</tspan><tspan x="8" dy="16" opacity="0.26">ｽ</tspan><tspan x="8" dy="16" opacity="0.29">ｼ</tspan><tspan x="8" dy="16" opacity="0.33">8</tspan><tspan x="8" dy="16" opacity="0.37">ﾒ</tspan><tspan x="8" dy="16" opacity="0.40">ﾐ</tspan><tspan x="8" dy="16" opacity="0.44">ﾚ</tspan><tspan x="8" dy="16" opacity="0.47">ﾙ</tspan><tspan x="8" dy="16" opacity="0.51">7</tspan><tspan x="8" dy="16" class="h">ｼ</tspan></text>
 <text class="r" y="-19" style="--a:-167px;--b:329px;--s:4.9s;--t:-0.8s"><tspan x="24" dy="16" opacity="0.08">8</tspan><tspan x="24" dy="16" opacity="0.13">1</tspan><tspan x="24" dy="16" opacity="0.17">ﾚ</tspan><tspan x="24" dy="16" opacity="0.22">ｳ</tspan><tspan x="24" dy="16" opacity="0.26">ﾘ</tspan><tspan x="24" dy="16" opacity="0.31">ﾋ</tspan><tspan x="24" dy="16" opacity="0.35">ﾎ</tspan><tspan x="24" dy="16" opacity="0.40">ﾛ</tspan><tspan x="24" dy="16" opacity="0.44">4</tspan><tspan x="24" dy="16" opacity="0.49">ﾙ</tspan><tspan x="24" dy="16" class="h">ﾛ</tspan></text>
 <text class="r" y="-76" style="--a:-46px;--b:386px;--s:9.0s;--t:-4.2s"><tspan x="40" dy="16" opacity="0.08">ｴ</tspan><tspan x="40" dy="16" opacity="0.15">ｳ</tspan><tspan x="40" dy="16" opacity="0.22">ｽ</tspan><tspan x="40" dy="16" opacity="0.29">ﾀ</tspan><tspan x="40" dy="16" opacity="0.37">ﾘ</tspan><tspan x="40" dy="16" opacity="0.44">ｲ</tspan><tspan x="40" dy="16" class="h">6</tspan></text>
@@ -520,4 +528,4 @@ text{font-family:"Hiragino Sans","Yu Gothic","Noto Sans CJK JP","MS Gothic",ui-m
 <text class="n" x="910.8" y="240" style="--t:0.44s">ｷ</text>
 <text class="n" x="921.2" y="226" style="--t:0.75s">ｹ</text>
 <text class="n" x="921.2" y="240" style="--t:0.82s">0</text>
-</g></svg>
+</svg></g><rect x="1.25" y="1.25" width="997.5" height="415.5" rx="16.25" fill="none" stroke="#14402f" stroke-width="2.5"/></svg>
