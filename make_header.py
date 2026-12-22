@@ -1,4 +1,4 @@
-"""Generates header.svg: Matrix-style digital rain that decodes into the name."""
+"""Generates matrix.svg: Matrix-style digital rain that decodes into the name."""
 import random
 
 random.seed(11)
@@ -51,4 +51,4 @@ for n, letter in enumerate(WORD):
                     start = random.Random(gx).uniform(0, 1.6) + gy * .07 - .9
                     out.append(f'<text class="n" x="{x0 + gx * CW:.1f}" y="{y0 + gy * CH:.0f}" style="--t:{start:.2f}s">{random.choice(GLYPHS)}</text>')
 out.append("</g></svg>")
-open("header.svg", "w", encoding="utf-8").write("\n".join(out))
+open("matrix.svg", "w", encoding="utf-8").write("\n".join(out))
