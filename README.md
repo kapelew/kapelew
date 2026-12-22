@@ -10,3 +10,10 @@
   <img src="https://skillicons.dev/icons?i=java,spring,python,postgres,supabase,git" height="48" alt="Java, Spring, Python, PostgreSQL, Supabase, Git"><br><br>
   <img src="https://skillicons.dev/icons?i=linux,bash,redhat,docker,kubernetes,jenkins,vercel" height="48" alt="Linux, Bash, Red Hat, Docker, Kubernetes, Jenkins, Vercel">
 </p>
+
+<h3 align="center">Contact</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord"><br>
+  via Discord: <b>@kapelew</b>
+</p>
