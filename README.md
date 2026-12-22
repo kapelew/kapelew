@@ -14,6 +14,6 @@
 <h3 align="center">Contact</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord"><br>
-  via Discord: <b>@kapelew</b>
+  <a href="https://discord.com/users/306133162608558082"><img src="https://skillicons.dev/icons?i=discord" height="48" alt="Discord"></a><br>
+  via Discord: <a href="https://discord.com/users/306133162608558082"><b>@kapelew</b></a>
 </p>
